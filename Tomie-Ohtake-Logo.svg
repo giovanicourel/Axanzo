@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="696" height="696.09515" version="1.1" viewBox="0 0 696 696.09515" xml:space="preserve" id="svg19" sodipodi:docname="Tomie avatar site.svg" inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)">
+  <defs id="defs5">
+    <clipPath id="clipPath16">
+      <path d="M 0,1200 H 1200 V 0 H 0 Z" id="path2"></path>
+    </clipPath>
+  </defs>
+  <g transform="matrix(0.58036224,0,0,-0.58036224,-0.43469132,696.09518)" id="g17">
+    <g clip-path="url(#clipPath16)" id="g15">
+      <g transform="translate(441.73,766.45)" id="g9">
+        <path d="m 0,0 c -22.539,0 -32.364,-14.449 -32.364,-40.458 v -251.99 c 0,-26.008 9.825,-40.455 32.364,-40.455 22.541,0 32.366,14.447 32.366,40.455 v 251.99 C 32.366,-14.449 22.541,0 0,0" fill="#ff005c" id="path7"></path>
+      </g>
+      <g transform="translate(882.7,397.72)" id="g13">
+        <path d="M 0,0 V 404.57 H 146.8 V 361.8 H 45.08 V 234.65 h 76.291 V 191.303 H 45.08 V 42.763 H 149.11 V -0.004 Z m -28.262,0 h -45.08 v 404.57 h 45.08 z m -74.319,0 h -42.768 V 279.73 L -193.319,0 h -50.861 l -47.971,279.73 V 0 h -42.768 v 404.57 h 61.263 l 54.907,-346.2 54.905,346.2 h 61.263 z m -260.94,83.225 c 0,-53.75 -24.274,-90.162 -77.448,-90.162 -53.171,0 -77.446,36.412 -77.446,90.162 v 238.12 c 0,53.75 24.275,90.162 77.446,90.162 53.174,0 77.448,-36.412 77.448,-90.162 z m -176.45,278.57 h -64.732 v -361.8 h -45.08 v 361.8 h -64.732 v 42.77 h 174.54 z m 257.77,439.9 c -331.23,0 -599.75,-268.52 -599.75,-599.75 0,-331.23 268.52,-599.75 599.75,-599.75 331.23,0 599.75,268.52 599.75,599.75 0,331.23 -268.52,599.75 -599.75,599.75" fill="#ff005c" id="path11"></path>
+      </g>
+    </g>
+  </g>
+</svg>

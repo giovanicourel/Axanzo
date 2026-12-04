@@ -1,0 +1,659 @@
+/* Aplica o estilo básico a todos os elementos. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans 3', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Estiliza html. */
+html {
+    scroll-behavior: smooth; 
+}
+/* Estiliza body. */
+body {
+    background-color: #ffffff;
+    color: #141b34;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+/* Estiliza h1, h2, h3. */
+h1, h2, h3 {
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.15;
+    margin-bottom: 0.6em;
+}
+/* Estiliza h1. */
+h1 { font-size: 3.5rem; font-weight: 800; }
+/* Estiliza h2. */
+h2 { font-size: 2.4rem; font-weight: 700; }
+/* Estiliza h3. */
+h3 { font-size: 1.25rem; font-weight: 600; }
+/* Estiliza p. */
+p {
+    margin-bottom: 1em;
+    max-width: 700px;
+}
+/* Estiliza ul. */
+ul {
+    list-style: none;
+}
+/* Estiliza a. */
+a {
+    color: inherit;
+}
+/* Estiliza img, svg. */
+img, svg {
+    max-width: 100%;
+}
+/* Estiliza .container. */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+/* Estiliza .btn. */
+.btn {
+    display: inline-block;
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #fff;
+    background-color: #e4002b;
+    padding: 1rem 1.7rem;
+    border-radius: 999px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+/* Estiliza .btn:hover. */
+.btn:hover {
+    background-color: #c40024;
+}
+/* Estiliza .btn-small. */
+.btn-small {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+}
+/* Estiliza .btn-ghost. */
+.btn-ghost {
+    background-color: transparent;
+    color: #fff;
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.7);
+}
+/* Estiliza .btn-ghost:hover. */
+.btn-ghost:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+/* Estiliza .link. */
+.link {
+    display: inline-block;
+    margin-top: 1rem;
+    font-weight: 600;
+    text-decoration: underline;
+}
+/* Estiliza .site-header. */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 1px 0 #dde2f0;
+}
+/* Estiliza .header-inner. */
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px 24px;
+    padding: 14px 20px;
+}
+/* Estiliza .logo. */
+.logo {
+    display: inline-block;
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 1.7rem;
+    text-decoration: none;
+    color: #f25a1f;
+}
+/* Estiliza .logo-light. */
+.logo-light {
+    color: #fff;
+}
+/* Estiliza .main-nav ul. */
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 22px;
+}
+/* Estiliza .main-nav a. */
+.main-nav a {
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+/* Estiliza .main-nav a:hover. */
+.main-nav a:hover {
+    color: #f25a1f;
+}
+/* Estiliza .main-nav .btn:hover. */
+.main-nav .btn:hover {
+    color: #fff;
+}
+/* Estiliza .hero. */
+.hero {
+    background: linear-gradient(110deg, #0a1a5c 0%, #14308f 45%, #d2410a 74%, #7d0a2a 100%);
+    color: #fff;
+    padding: 100px 0 130px;
+}
+/* Estiliza .hero h1. */
+.hero h1 {
+    max-width: 600px;
+}
+/* Estiliza .hero-lead. */
+.hero-lead {
+    font-size: 1.2rem;
+    max-width: 560px;
+    color: #e7ebff;
+}
+/* Estiliza .hero-actions. */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+/* Estiliza .section. */
+.section {
+    padding: 5rem 0;
+}
+/* Estiliza .section-tint. */
+.section-tint {
+    background-color: #f3f5fc;
+}
+/* Estiliza .section-head. */
+.section-head {
+    margin-bottom: 2.5rem;
+}
+/* Estiliza .section-head p. */
+.section-head p {
+    color: #55607a;
+    font-size: 1.15rem;
+}
+/* Estiliza .split. */
+.split {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px 60px;
+}
+/* Estiliza .split div, .split form, .split ul. */
+.split div,
+.split form,
+.split ul {
+    width: 540px;
+    max-width: 100%;
+}
+/* Estiliza .solutions. */
+.solutions {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 24px;
+}
+/* Estiliza .solution. */
+.solution {
+    width: 360px;
+    max-width: 100%;
+    padding: 2rem 2rem 6rem 2rem;
+    border-radius: 14px;
+    color: #fff;
+    transition: transform 0.25s;
+}
+/* Estiliza .solution:hover. */
+.solution:hover {
+    transform: translateY(-6px);
+}
+/* Estiliza .solution p. */
+.solution p {
+    color: rgba(255, 255, 255, 0.92);
+}
+/* Estiliza .solution li. */
+.solution li {
+    padding: 0.45rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+/* Estiliza .solution-blue. */
+.solution-blue   { background: linear-gradient(160deg, #1b4ddb, #0a1a5c); }
+/* Estiliza .solution-orange. */
+.solution-orange { background: linear-gradient(160deg, #f25a1f, #d2410a); }
+/* Estiliza .solution-red. */
+.solution-red    { background: linear-gradient(160deg, #e4002b, #8f001d); }
+/* Estiliza .page-hero. */
+.page-hero {
+    background: linear-gradient(110deg, #0a1a5c, #14308f 48%, #f25a1f 100%);
+    color: #fff;
+    padding: 5rem 0;
+}
+/* Estiliza .page-hero h1. */
+.page-hero h1 {
+    max-width: 600px;
+}
+/* Estiliza .page-hero p. */
+.page-hero p {
+    color: #e7ebff;
+    font-size: 1.15rem;
+}
+/* Estiliza .content-block. */
+.content-block {
+    padding: 4rem 0;
+}
+/* Estiliza .text-card. */
+.text-card {
+    padding: 1.8rem;
+    background-color: #f3f5fc;
+    border-radius: 14px;
+    margin-bottom: 1.2rem;
+}
+/* Estiliza .text-card h2. */
+.text-card h2 {
+    color: #0a1a5c;
+}
+/* Estiliza .merge. */
+.merge {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2rem 0 3rem 0;
+}
+/* Estiliza .merge-side. */
+.merge-side {
+    width: 380px;
+    max-width: 100%;
+    padding: 2.5rem;
+    color: #fff;
+}
+/* Estiliza .merge-side p. */
+.merge-side p {
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 0;
+}
+/* Estiliza .merge-akzo. */
+.merge-akzo {
+    background-color: #1b4ddb;
+    border-radius: 14px 0 0 14px;
+}
+/* Estiliza .merge-axalta. */
+.merge-axalta {
+    background-color: #e4002b;
+    border-radius: 0 14px 14px 0;
+}
+/* Estiliza .merge-core. */
+.merge-core {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 2.2rem;
+    background-color: #d2410a;
+    color: #fff;
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+}
+/* Estiliza .benefits. */
+.benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+/* Estiliza .benefits div. */
+.benefits div {
+    width: 340px;
+    max-width: 100%;
+}
+/* Estiliza .benefits p. */
+.benefits p {
+    color: #55607a;
+    margin-bottom: 0;
+}
+/* Estiliza .palette-title. */
+.palette-title {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: #0a1a5c;
+    font-size: 1.2rem;
+}
+/* Estiliza .swatches. */
+.swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+/* Estiliza .swatches li. */
+.swatches li {
+    width: 265px;
+    max-width: 100%;
+    padding: 8rem 0 0 0;
+    border-radius: 14px;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+/* Estiliza .swatches span. */
+.swatches span {
+    display: block;
+    padding: 0.7rem 1rem;
+    background-color: transparent;
+    color: transparent;
+    border-radius: 0 0 14px 14px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+/* Estiliza .swatches li:hover span. */
+.swatches li:hover span {
+    background-color: #ffffff;
+    color: #141b34;
+}
+/* Estiliza .partner-grid. */
+.partner-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 1rem;
+    margin-bottom: 2.5rem;
+}
+/* Estiliza .partner-card. */
+.partner-card {
+    width: 160px;
+    max-width: 100%;
+    padding: 1rem;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 0 0 1px #e3e8ef, 0 8px 24px rgba(10, 26, 92, 0.06);
+    text-align: center;
+}
+/* Estiliza .partner-card h3. */
+.partner-card h3 {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+    color: #0a1a5c;
+    font-size: 1rem;
+}
+/* Estiliza .partner-logo. */
+.partner-logo {
+    padding: 1.6rem 0.4rem;
+}
+/* Estiliza .partner-logo img. */
+.partner-logo img {
+    display: block;
+    width: 90px;
+    margin: 0 auto;
+}
+/* Estiliza .partner-logo.wordmark. */
+.partner-logo.wordmark {
+    color: #25334a;
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-align: center;
+    line-height: 1.05;
+}
+/* Estiliza .partner-logo.wordmark.vermelho. */
+.partner-logo.wordmark.vermelho { color: #e13a32; }
+/* Estiliza .partner-logo.wordmark.azul. */
+.partner-logo.wordmark.azul     { color: #1765a8; }
+/* Estiliza .partner-logo.wordmark.verde. */
+.partner-logo.wordmark.verde    { color: #4b7d24; }
+/* Estiliza .partner-note. */
+.partner-note {
+    margin-top: 2rem;
+    padding: 1rem 1.2rem;
+    border-top: 4px solid #f25a1f;
+    background-color: #f5f7fb;
+    border-radius: 8px;
+    color: #536174;
+}
+/* Estiliza .eco-list li. */
+.eco-list li {
+    margin-bottom: 1.5rem;
+    padding: 0.8rem 0 0 0;
+    border-top: 4px solid #f25a1f;
+}
+/* Estiliza .eco-list p. */
+.eco-list p {
+    margin-bottom: 0;
+}
+/* Estiliza .eco-list .eco-azul. */
+.eco-list .eco-azul     { border-top: 4px solid #5b86ff; }
+/* Estiliza .eco-list .eco-vermelho. */
+.eco-list .eco-vermelho { border-top: 4px solid #ff5a78; }
+/* Estiliza .location. */
+.location {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+}
+/* Estiliza .location-info. */
+.location-info {
+    width: 420px;
+    max-width: 100%;
+}
+/* Estiliza .location-info li. */
+.location-info li {
+    margin-bottom: 1.5rem;
+    padding: 0.8rem 0 0 0;
+    border-top: 4px solid #f25a1f;
+}
+/* Estiliza .location-info h3. */
+.location-info h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+}
+/* Estiliza .location-info p. */
+.location-info p {
+    margin-bottom: 0;
+}
+/* Estiliza .location-info p a. */
+.location-info p a {
+    font-weight: 600;
+    text-decoration: underline;
+}
+/* Estiliza .location-info .info-azul. */
+.location-info .info-azul     { border-top: 4px solid #1b4ddb; }
+/* Estiliza .location-info .info-vermelho. */
+.location-info .info-vermelho { border-top: 4px solid #e4002b; }
+/* Estiliza .location-info .info-botao. */
+.location-info .info-botao {
+    padding: 0;
+    border-top: 0;
+}
+/* Estiliza .map. */
+.map {
+    width: 640px;
+    max-width: 100%;
+    border-radius: 14px;
+    background-color: #e4e8f5;
+    box-shadow: 0 0 0 1px #dde2f0;
+}
+/* Estiliza .map iframe. */
+.map iframe {
+    display: block;
+    width: 100%;
+    border-radius: 14px;
+}
+/* Estiliza .endereco. */
+.endereco {
+    margin-top: 2rem;
+    padding: 1.2rem 1.4rem;
+    background-color: #f3f5fc;
+    border-top: 4px solid #1b4ddb;
+    border-radius: 14px;
+}
+/* Estiliza .form. */
+.form {
+    padding: 2rem;
+    background-color: #f3f5fc;
+    border-radius: 14px;
+}
+/* Estiliza .form label. */
+.form label {
+    display: block;
+    font-weight: 600;
+    margin-top: 0.8rem;
+    margin-bottom: 0.3rem;
+}
+/* Estiliza .form input, .form select, .form textarea. */
+.form input,
+.form select,
+.form textarea {
+    display: block;
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.75rem 0.9rem;
+    color: #141b34;
+    background-color: #fff;
+    border-radius: 10px;
+}
+/* Estiliza .form .btn. */
+.form .btn {
+    margin-top: 1.4rem;
+}
+/* Estiliza .site-footer. */
+.site-footer {
+    background-color: #060f3a;
+    color: #cfd6f5;
+    padding: 3.5rem 0 0 0;
+    border-top: 4px solid #f25a1f;
+}
+/* Estiliza .footer-inner. */
+.footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+/* Estiliza .footer-brand. */
+.footer-brand {
+    width: 450px;
+    max-width: 100%;
+}
+/* Estiliza .footer-inner nav. */
+.footer-inner nav {
+    width: 220px;
+    max-width: 100%;
+}
+/* Estiliza .footer-inner h3. */
+.footer-inner h3 {
+    color: #fff;
+    font-size: 1rem;
+}
+/* Estiliza .footer-inner li. */
+.footer-inner li {
+    margin-bottom: 0.4rem;
+}
+/* Estiliza .footer-inner a. */
+.footer-inner a {
+    text-decoration: none;
+}
+/* Estiliza .footer-inner a:hover. */
+.footer-inner a:hover {
+    text-decoration: underline;
+}
+/* Estiliza .copyright. */
+.copyright {
+    max-width: none;
+    margin: 3rem 0 0 0;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+/* Estiliza .merge-side .link. */
+.merge-side .link {
+    margin-top: 0.5rem;
+    color: #fff;
+}
+/* Estiliza .stats. */
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+/* Estiliza .stat. */
+.stat {
+    width: 265px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 14px;
+    background-color: #0a1a5c;
+    color: #fff;
+}
+/* Estiliza .stat strong. */
+.stat strong {
+    display: block;
+    font-family: 'Sora', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #f25a1f;
+}
+/* Estiliza .card-grid. */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+/* Estiliza .card-grid .text-card. */
+.card-grid .text-card {
+    width: 270px;
+    max-width: 100%;
+    margin-bottom: 0;
+    background-color: #fff;
+    border-top: 4px solid #1b4ddb;
+}
+/* Estiliza .card-grid .text-card h3. */
+.card-grid .text-card h3 {
+    color: #0a1a5c;
+}
+/* Estiliza .card-grid .text-card ul. */
+.card-grid .text-card li {
+    padding: 0.3rem 0;
+    border-top: 1px solid #e3e8ef;
+}
+.hero-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.hero-texto {
+  flex: 1;
+}
+.hero-imagem {
+  flex-shrink: 0;
+}
+.hero-imagem img {
+  max-width: 280px; /* Ajuste o tamanho conforme achar melhor */
+  height: auto;
+  display: block;
+}
+/* Ajuste para telas pequenas (celular) */
+@media (max-width: 768px) {
+  .hero-split {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.hero-imagem img.logo-axalta {
+  padding: 16px 24px;
+  border-radius: 12px;
+  filter: none; /* Garante que não herda o filtro branco do outro logo */
+}
+.hero-imagem img.banner-axanzo {
+  max-width: 300px; /* Ajuste a largura se desejar maior ou menor */
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  filter: none;
+}
